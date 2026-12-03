@@ -1,0 +1,85 @@
+.figures {
+    display: flex;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+.target-position,
+.target-transform {
+    width: 150px;
+    height: 150px;
+}
+
+.ring {
+    width: 120px;
+    height: 120px;
+    border: 18px solid #000000;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.dot {
+    width: 40px;
+    height: 40px;
+    background-color: #000000;
+    border-radius: 50%;
+}
+
+.line-v {
+    width: 6px;
+    height: 144px;
+    background-color: #000000;
+}
+
+.line-h {
+    width: 144px;
+    height: 6px;
+    background-color: #000000;
+}
+
+.target-position {
+    position: relative;
+}
+
+.target-position .ring,
+.target-position .dot,
+.target-position .line-v,
+.target-position .line-h {
+    position: absolute;
+}
+
+.target-position .ring {
+    top: 15px;
+    left: 15px;
+}
+
+.target-position .dot {
+    top: 55px;
+    left: 55px;
+}
+
+.target-position .line-v {
+    top: 3px;
+    left: 72px;
+}
+
+.target-position .line-h {
+    top: 72px;
+    left: 3px;
+}
+
+.target-transform .ring {
+    transform: translate(15px, 15px);
+}
+
+.target-transform .dot {
+    transform: translate(55px, -65px);
+}
+
+.target-transform .line-v {
+    transform: translate(72px, -157px);
+}
+
+.target-transform .line-h {
+    transform: translate(3px, -232px);
+}
