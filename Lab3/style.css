@@ -53,3 +53,52 @@ h2 {
     line-height: 100px;
     background-color: #fcf3b2;
 }
+
+.layout-flex {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    font-size: 28px;
+    font-weight: bold;
+    color: #262626;
+}
+
+.flex-row-top {
+    display: flex;
+    width: 100%;
+}
+
+.flex-img-top,
+.flex-text-top,
+.flex-img-mid,
+.flex-text-bot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-img-top {
+    width: 25%;
+    height: 350px;
+    background-color: #b8cce4;
+}
+
+.flex-text-top {
+    width: 75%;
+    height: 350px;
+    background-color: #b2e5f5;
+}
+
+.flex-img-mid {
+    width: 100%;
+    height: 110px;
+    background-color: #2e74b5;
+}
+
+.flex-text-bot {
+    width: 100%;
+    height: 100px;
+    background-color: #fcf3b2;
+}
