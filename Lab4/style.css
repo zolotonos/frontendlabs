@@ -1,0 +1,20 @@
+.style-first {
+    background-color: #0000ff;
+    color: #ffffff;
+}
+
+.style-second {
+    background-color: #32cd32;
+    color: #000000;
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+.controls button {
+    padding: 6px 14px;
+    margin-right: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
